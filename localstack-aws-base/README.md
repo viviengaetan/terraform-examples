@@ -42,6 +42,9 @@ This README will describe the process for having the folder in that state.
    * Change the name to `a-bucket-i-am`
    * Run terraform apply
      * This should crash since we haven't started the localstack
+   * Run `docker compose up -d`
+   * Run `terraform apply`
+   * You can now run `docker compose exec localstack awslocal s3 ls` to see the bucket
 
 # Useful resources
 
